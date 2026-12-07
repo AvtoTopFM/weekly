@@ -1,19 +1,19 @@
-TRACK
-= 85•
-tch:
-ntu-latest tes: 3
-eck Khorgos scoreboard
-3 - <<'PY'
-urllib. request re
-html
-"https://xorgos.com/index.php?lang=ru&view=regist
-urllib.request.Request(url, headers={
-ser-Agent": "AvtoTopFM-TRACK/1.0"
-rllib.request.urlopen(req, timeout=30) as respons
-ge = response.read(). decode ("utf-8")
-html.unescape(re.sub (r"<[^>]+>", " ", page))
-= re.findall(I"|bIA-Z]{3}\d{5,8}\b", page)
-codes:
-ise RuntimeError("Queue data not found")
-de in dict. fromkeys (codes): int (code)
-"AvtoTopFM TRACK: source test OK")
+
+name: AvtoTopFM TRACK
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  check-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check Khorgos scoreboard
+        run: |
+          curl -fLsS --max-time 30 'https://xorgos.com/index.php?lang=ru&view=register' -o scoreboard.html
+          grep -oE '[A-Z]{3}[0-9]{5,8}' scoreboard.html | sort -u > codes.txt
+          test -s codes.txt
+          cat codes.txt
