@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvtoTopFM CALCULATOR</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#0b0b0b;
+color:#fff;
+font-family:Arial,sans-serif;
+}
+main{
+max-width:540px;
+margin:auto;
+padding:24px 18px;
+}
+h1{
+color:#ed2638;
+font-size:36px;
+text-align:center;
+margin-bottom:5px;
+}
+.subtitle{
+text-align:center;
+color:#aaa;
+letter-spacing:3px;
+}
+.route{
+text-align:center;
+margin:24px 0;
+}
+.panel{
+background:#171717;
+border:1px solid #333;
+border-radius:20px;
+padding:20px;
+}
+label{
+display:block;
+color:#ccc;
+font-size:14px;
+margin:18px 0 8px;
+}
+input,select{
+width:100%;
+background:#242424;
+color:#fff;
+border:1px solid #444;
+border-radius:10px;
+padding:14px;
+font-size:16px;
+color-scheme:dark;
+}
+button{
+width:100%;
+background:#ed2638;
+color:white;
+border:0;
+border-radius:12px;
+padding:18px;
+font-size:16px;
+font-weight:bold;
+margin-top:24px;
+}
+.result{
+text-align:center;
+margin-top:24px;
+padding:24px 12px;
+background:#101010;
+border:1px solid #333;
+border-radius:14px;
+}
+.amount{
+font-size:36px;
+font-weight:bold;
+margin:16px 0;
+}
+.note{
+color:#999;
+font-size:12px;
+line-height:1.6;
+}
+a{
+display:block;
+color:#aaa;
+text-align:center;
+text-decoration:none;
+margin:20px 0;
+}
+footer{
+text-align:center;
+color:#777;
+font-size:12px;
+margin:30px 0;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>AvtoTopFM</h1>
+<div class="subtitle">CALCULATOR</div>
+<div class="route">
+🇨🇳 Китай → Владивосток 🇷🇺
+</div>
+
+<div class="panel">
+<form id="calculator">
+
+<label>Марка и модель автомобиля</label>
+<input id="model" placeholder="Например, Volkswagen Tharu" required>
+
+<label>Дата выпуска автомобиля</label>
+<input id="release" type="date" required>
+
+<label>Тип двигателя</label>
+<select id="engine">
+<option value="petrol">Бензин</option>
+<option value="diesel">Дизель</option>
+<option value="hybrid">Гибрид</option>
+<option value="electric">Электромобиль</option>
+</select>
+
+<label>Объём двигателя, см³</label>
+<input id="volume" type="number" min="0" placeholder="1400" required>
+
+<label>Мощность двигателя, л.с.</label>
+<input id="power" type="number" min="1" placeholder="150" required>
+
+<label>Стоимость автомобиля в Китае, ¥</label>
+<input id="price" type="number" min="1" placeholder="100000" required>
+
+<label>Год таможенного оформления</label>
+<select id="year">
+<option value="2026">2026 год</option>
+<option value="2027">2027 год</option>
+</select>
+
+<button type="submit">
+РАССЧИТАТЬ СТОИМОСТЬ
+</button>
+
+</form>
+
+<div class="result">
+<div class="note">
+СТОИМОСТЬ ПОД КЛЮЧ<br>
+ВО ВЛАДИВОСТОКЕ
+</div>
+<div class="amount" id="amount">— ₽</div>
+<div class="note" id="status">
+Сервис готовится к запуску
+</div>
+</div>
+
+<p class="note">
+Расчёт носит предварительный характер.
+Окончательная стоимость зависит от условий
+ввоза, курса валют и таможенного оформления.
+</p>
+</div>
+
+<a href="./">← Вернуться в журнал</a>
+<a href="track.html">Отследить автовоз</a>
+
+<footer>
+© AvtoTopFM 2026
+</footer>
+</main>
+
+<script>
+document.getElementById("calculator")
+.addEventListener("submit",function(event){
+event.preventDefault();
+document.getElementById("status").textContent=
+"Сервер расчётов пока не подключён.";
+});
+</script>
+</body>
+</html>
