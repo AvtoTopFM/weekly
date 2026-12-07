@@ -32,3 +32,71 @@ document.addEventListener("DOMContentLoaded", function () {
   if (main) main.prepend(nav);
 });
 </script>
+<script>
+window.addEventListener("load", function () {
+  const headings = [...document.querySelectorAll("h2,h3")];
+
+  const heading = headings.find(h =>
+    h.textContent.includes("03 / Калькуляторы")
+  );
+
+  if (!heading) return;
+
+  const chart = headings.find(h =>
+    h.textContent.trim() === "Динамика юаня"
+  );
+
+  if (!chart || heading.parentElement !== chart.parentElement)
+    return;
+
+  let el = heading.nextElementSibling;
+  while (el && el !== chart) {
+    el.hidden = true;
+    el.style.display = "none";
+    el = el.nextElementSibling;
+  }
+
+  const frame = document.createElement("iframe");
+
+  frame.src = "https://yellow-bird-770eavtotopfm-calculator.mazdauyrik.workers.dev/app";
+  frame.title = "AvtoTopFM CALCULATOR";
+  frame.style.cssText = "width:100%;height:1150px;border:0;border-radius:16px;background:#101010;display:block;margin:16px 0;";
+
+  heading.after(frame);
+});
+</script>
+<script>
+window.addEventListener("load", function () {
+  const headings = [...document.querySelectorAll("h2,h3")];
+
+  const heading = headings.find(h =>
+    h.textContent.includes("03 / Калькуляторы")
+  );
+
+  if (!heading) return;
+
+  const chart = headings.find(h =>
+    h.textContent.trim() === "Динамика юаня"
+  );
+
+  if (!chart || heading.parentElement !== chart.parentElement)
+    return;
+
+  let el = heading.nextElementSibling;
+  while (el && el !== chart) {
+    el.hidden = true;
+    el.style.display = "none";
+    el = el.nextElementSibling;
+  }
+
+  const frame = document.createElement("iframe");
+
+  frame.src = "https://yellow-bird-770eavtotopfm-calculator.mazdauyrik.workers.dev/app";
+  frame.title = "AvtoTopFM CALCULATOR";
+  frame.style.cssText = "width:100%;height:1150px;border:0;border-radius:16px;background:#101010;display:block;margin:16px 0;";
+
+  heading.after(frame);
+});
+</script>
+
+
