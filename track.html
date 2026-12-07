@@ -1,1 +1,90 @@
-<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AvtoTopFM TRACK</title><style>*{box-sizing:border-box}body{background:#101012;color:#fff;font:16px/1.5 system-ui;margin:0}main{max-width:600px;margin:auto;padding:24px}h1{color:#ff3943;font-size:34px}section{background:#202024;border:1px solid #39393f;border-radius:18px;padding:20px}label{display:block;margin-top:16px}input,button,a.btn{display:block;width:100%;padding:14px;border-radius:9px;font:inherit;margin:8px 0;color:white}input{background:#101012;border:1px solid #777}button,a.btn{background:#c9222d;border:0;text-align:center;text-decoration:none;font-weight:700}a{color:#ff737a}small{color:#ccc}output{display:block;margin-top:18px;white-space:pre-line}</style><main><a href="index.html">← Журнал AvtoTopFM</a><h1>AvtoTopFM TRACK</h1><h2>Электронная очередь</h2><p>🇨🇳 Хоргос → Нур Жолы 🇰🇿</p><section><form id="f"><label for="plate">Государственный номер транспорта</label><input id="plate" required maxlength="24" placeholder="916AW17"><label for="q">Номер электронной очереди</label><input id="q" required pattern="[A-Za-z]{3}[0-9]{1,9}" placeholder="ZLA006370"><a class="btn" href="https://xorgos.com/index.php?lang=ru&amp;view=register" target="_blank" rel="noopener">Открыть актуальное табло</a><label for="current">Последний номер вызова с табло (той же категории)</label><input id="current" required pattern="[A-Za-z]{3}[0-9]{1,9}" placeholder="Введите номер с табло"><button>Проверить продвижение очереди</button></form><output id="result" aria-live="polite"></output><small>Расчёт по введённым данным. Разница номеров не равна точному количеству машин. Госномер и пересечение границы не проверяются. Автоматическое обновление пока недоступно.</small></section><p><small>© AvtoTopFM 2026</small></p></main><script>const cats={ZLA:'Автовозы',ZZA:'Тяжёлые специальные',ZPA:'Тяжёлые обычные',ZGA:'Фрукты и овощи',ZBA:'Бондовые',ZDA:'Крупногабаритные',SDA:'Большие автомобили',SXA:'Малые автомобили',SZA:'Спецтехника'};document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const a=document.getElementById('q').value.toUpperCase(),b=document.getElementById('current').value.toUpperCase(),p=a.slice(0,3),r=document.getElementById('result');if(p!==b.slice(0,3)||!Number(a.slice(3))||!Number(b.slice(3))){r.textContent='Проверьте номера: категория должна совпадать, номера должны быть больше нуля.';return}const d=Number(a.slice(3))-Number(b.slice(3));r.textContent=(cats[p]||p)+'\n'+document.getElementById('plate').value+' (введён вами)\n'+(d>0?'Разница номеров: '+d:'Табло достигло или прошло ваш номер. Уточните статус у перевозчика.');});</script></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvtoTopFM TRACK</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0c0c;color:white;font-family:Arial,sans-serif}
+main{max-width:480px;margin:auto;padding:25px 18px}
+h1{color:#ef3038;font-size:32px;margin-bottom:5px}
+h2{font-size:20px}
+small,p{color:#aaa;line-height:1.5}
+.panel{background:#191919;border:1px solid #333;border-radius:18px;padding:22px;margin:20px 0}
+label{display:block;margin:18px 0 8px;color:#ccc}
+input{width:100%;padding:15px;background:#101010;color:white;border:1px solid #444;border-radius:10px;font-size:18px}
+button{width:100%;padding:16px;background:#df202b;color:white;border:0;border-radius:10px;font-size:16px;font-weight:bold;margin-top:20px}
+.number{font-size:32px;font-weight:bold;color:#43d68b;margin:12px 0}
+a{color:#aaa}
+</style>
+</head>
+<body>
+<main>
+<h1>AvtoTopFM TRACK</h1>
+<p>Сервис отслеживания очереди автовозов</p>
+<h2>🇨🇳 Хоргос — Нур Жолы 🇰🇿</h2>
+<div class="panel">
+<small>Текущий номер по табло</small>
+<div class="number" id="latest">Загрузка...</div>
+<small id="updated"></small>
+<p id="warning"></p>
+</div>
+<div class="panel">
+<label for="truck">Госномер автовоза</label>
+<input id="truck" placeholder="916AW17">
+<label for="queue">Номер очереди</label>
+<input id="queue" placeholder="ZLA6370">
+<button onclick="calculate()">ПРОВЕРИТЬ ОЧЕРЕДЬ</button>
+<div id="result" aria-live="polite"></div>
+</div>
+<p>Источник: xorgos.com. Разница номеров не равна количеству машин. Вызов номера не подтверждает пересечение границы.</p>
+<a href="./">← Новости AvtoTopFM</a>
+</main>
+<script>
+let data=null;
+async function load(){
+try{
+const r=await fetch('./track-data.json?t='+Date.now(),{cache:'no-store'});
+if(!r.ok)throw Error();
+const d=await r.json();
+if(!/^ZLA\d+$/.test(d.latest)||!Number.isFinite(Date.parse(d.updated_at)))throw Error();
+data=d;
+document.getElementById('latest').textContent=data.latest;
+document.getElementById('updated').textContent='Получено: '+new Date(data.updated_at).toLocaleString('ru-RU',{timeZone:'Europe/Moscow'})+' МСК';
+document.getElementById('warning').textContent=Date.now()-Date.parse(data.updated_at)>2700000?'⚠ Данные старше 45 минут.':'';
+}catch(e){
+data=null;
+document.getElementById('latest').textContent='Нет данных';
+document.getElementById('warning').textContent='Не удалось загрузить табло. Повторите позже.';
+}
+document.getElementById('result').textContent='';
+}
+function calculate(){
+const result=document.getElementById('result');
+const truck=document.getElementById('truck').value.trim().toUpperCase();
+const queue=document.getElementById('queue').value.trim().toUpperCase();
+if(!truck||!/^ZLA\d{1,8}$/.test(queue)){
+result.textContent='Введите госномер и корректный номер очереди ZLA.';
+return;
+}
+if(!data){
+result.textContent='Данные табло недоступны.';
+return;
+}
+const diff=Number(queue.slice(3))-Number(data.latest.slice(3));
+result.replaceChildren();
+const p=document.createElement('p');
+p.textContent='Автовоз: '+truck;
+const n=document.createElement('div');
+n.className='number';
+n.textContent=diff>0?String(diff):'Номер достигнут';
+const s=document.createElement('p');
+s.textContent=diff>0?'Разница номеров очереди':'По последнему полученному табло. Уточните статус у перевозчика.';
+result.append(p,n,s);
+}
+load();
+setInterval(load,60000);
+</script>
+</body>
+</html>
