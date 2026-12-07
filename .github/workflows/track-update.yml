@@ -1,19 +1,42 @@
-
 name: AvtoTopFM TRACK
 
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: track-update
+  cancel-in-progress: false
 
 jobs:
-  check-source:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - name: Check Khorgos scoreboard
+      - uses: actions/checkout@v4
+      - name: Update scoreboard
         run: |
-          curl -fLsS --max-time 30 'https://xorgos.com/index.php?lang=ru&view=register' -o scoreboard.html
-          grep -oE '[A-Z]{3}[0-9]{5,8}' scoreboard.html | sort -u > codes.txt
-          test -s codes.txt
-          cat codes.txt
+          curl -fLsS --max-time 30 'https://xorgos.com/index.php?lang=ru&view=register' -o /tmp/scoreboard.html
+          python3 - <<'PY'
+          import re, json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          page = Path('/tmp/scoreboard.html').read_text()
+          codes = sorted(set(re.findall(r'\bZLA\d{5,8}\b', page)), key=lambda x: int(x[3:]))
+          if len(codes) != 2:
+              raise RuntimeError('Unexpected ZLA data')
+          data = dict(category='ZLA', first=codes[0], latest=codes[-1], updated_at=datetime.now(timezone.utc).isoformat())
+          Path('track-data.json').write_text(json.dumps(data, indent=2))
+          print(data)
+          PY
+      - name: Save data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add track-data.json
+          git diff --cached --quiet || (git commit -m 'Update TRACK data' && git push)
+
