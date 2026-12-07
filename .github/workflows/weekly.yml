@@ -1,0 +1,19 @@
+name: AvtoTopFM Weekly News
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    steps:
+      - name: AvtoTopFM test
+        run: |
+          echo "AvtoTopFM WEEKLY NEWS PRO"
+          echo "Automation test successful"
+          date -u
