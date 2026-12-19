@@ -16,7 +16,8 @@
       "rub": 2165960,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVKboVWA0",
       "trim": "2022 A3L Limousine 35 TFSI Progressive Elegant",
-      "mileage": 30000
+      "mileage": 30000,
+      "cc": 1400
     },
     {
       "id": 2,
@@ -30,7 +31,8 @@
       "rub": 2403164,
       "link": "https://max.ru/channel_AvtoTopFM1/AaF3xMeBY_w",
       "trim": "2022 A3L Limousine 35 TFSI Progressive Elegant",
-      "mileage": 48000
+      "mileage": 48000,
+      "cc": 1400
     },
     {
       "id": 3,
@@ -44,7 +46,8 @@
       "rub": 2165960,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVZ4ReJns",
       "trim": "2022 35 TFSI Progressive Dynamic",
-      "mileage": 39000
+      "mileage": 39000,
+      "cc": 1400
     },
     {
       "id": 4,
@@ -58,7 +61,8 @@
       "rub": 2794231,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVdIE-VJ8",
       "trim": "2022 35 TFSI Sport Dynamic",
-      "mileage": 42000
+      "mileage": 42000,
+      "cc": 1400
     },
     {
       "id": 5,
@@ -72,7 +76,8 @@
       "rub": 2736533,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFUG1uIK2Y",
       "trim": "2022 35TFSI Спорт",
-      "mileage": 39000
+      "mileage": 39000,
+      "cc": 1400
     },
     {
       "id": 6,
@@ -86,7 +91,8 @@
       "rub": 2379854,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcQe9CNEc",
       "trim": "2022 sDrive20Li Sport",
-      "mileage": 58000
+      "mileage": 58000,
+      "cc": 1500
     },
     {
       "id": 7,
@@ -100,7 +106,8 @@
       "rub": 2341388,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCfKK4mE3w",
       "trim": "2022 sDrive20Li Luxury",
-      "mileage": 43000
+      "mileage": 43000,
+      "cc": 1500
     },
     {
       "id": 8,
@@ -114,7 +121,8 @@
       "rub": 2251635,
       "link": null,
       "trim": "2022г. sDrive20Li премиум",
-      "mileage": 55000
+      "mileage": 55000,
+      "cc": 1500
     },
     {
       "id": 9,
@@ -128,7 +136,8 @@
       "rub": 2518561,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcV-q4Uhk",
       "trim": "2022 280TSI Luxary",
-      "mileage": 45000
+      "mileage": 45000,
+      "cc": 1400
     },
     {
       "id": 10,
@@ -142,7 +151,8 @@
       "rub": 2916039,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcbCLWKS0",
       "trim": "2023 280TSI Luxary Plus Advanced",
-      "mileage": 5000
+      "mileage": 5000,
+      "cc": 1400
     },
     {
       "id": 11,
@@ -156,7 +166,8 @@
       "rub": 2230069,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgMeQMdS4",
       "trim": "2021 280TSI DSG R-Line",
-      "mileage": 40000
+      "mileage": 40000,
+      "cc": 1400
     },
     {
       "id": 12,
@@ -170,7 +181,8 @@
       "rub": 2268535,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgZczOC8c",
       "trim": "2021 280TSI DSG R-Line",
-      "mileage": 37000
+      "mileage": 37000,
+      "cc": 1400
     },
     {
       "id": 13,
@@ -184,7 +196,8 @@
       "rub": 1896701,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgc2PkY9g",
       "trim": "2021 280TSI DSG 30th Anniversary",
-      "mileage": 8800
+      "mileage": 8800,
+      "cc": 1400
     },
     {
       "id": 14,
@@ -198,7 +211,8 @@
       "rub": 2012097,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDsXARjQjA",
       "trim": "2021 280TSI DSG PRO",
-      "mileage": 48000
+      "mileage": 48000,
+      "cc": 1400
     },
     {
       "id": 15,
@@ -212,7 +226,8 @@
       "rub": 2198014,
       "link": "https://max.ru/channel_AvtoTopFM1/AaF32RNuVos",
       "trim": "2021 280TSI DSG R-Line",
-      "mileage": 35000
+      "mileage": 35000,
+      "cc": 1400
     },
     {
       "id": 16,
@@ -226,7 +241,8 @@
       "rub": 2133493,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgkiX-TJk",
       "trim": "2025 200TSI DSG Comfortline",
-      "mileage": 0.029
+      "mileage": 0.029,
+      "cc": 1200
     },
     {
       "id": 17,
@@ -240,7 +256,8 @@
       "rub": 1562870,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgmtejXP8",
       "trim": "2023 200TSI DSG Highline PRO",
-      "mileage": 4.7
+      "mileage": 4.7,
+      "cc": 1200
     },
     {
       "id": 18,
@@ -254,7 +271,8 @@
       "rub": 1614158,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjYLOFV9k",
       "trim": "2023 200TSI DSG Highline PRO",
-      "mileage": 4.4
+      "mileage": 4.4,
+      "cc": 1200
     },
     {
       "id": 19,
@@ -268,7 +286,8 @@
       "rub": 2828071,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjaYsRHJo",
       "trim": "2023 280TSI DSG Comfortline (2M Edition)",
-      "mileage": 4.9
+      "mileage": 4.9,
+      "cc": 1400
     },
     {
       "id": 20,
@@ -282,7 +301,8 @@
       "rub": 2627547,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjcissG4c",
       "trim": "2025 Public Edition 280TSI DSG Highline",
-      "mileage": 0.047
+      "mileage": 0.047,
+      "cc": 1400
     },
     {
       "id": 21,
@@ -296,7 +316,8 @@
       "rub": 1826180,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTrAPlB9M",
       "trim": "2022 Lamando L 280TSI DSG Sport",
-      "mileage": 39000
+      "mileage": 39000,
+      "cc": 1400
     },
     {
       "id": 22,
@@ -310,7 +331,8 @@
       "rub": 2063385,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjkIZqf2I",
       "trim": "2022 Lamando L 280TSI DSG Sport",
-      "mileage": 5.2
+      "mileage": 5.2,
+      "cc": 1400
     },
     {
       "id": 23,
@@ -324,7 +346,8 @@
       "rub": 1883879,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjmTPmHM4",
       "trim": "2022 Lamando L 280TSI DSG Comfort",
-      "mileage": 5.4
+      "mileage": 5.4,
+      "cc": 1400
     },
     {
       "id": 24,
@@ -338,7 +361,8 @@
       "rub": 2005686,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCo4stOMhM",
       "trim": "2023 Lamando L 280TSI DSG Sport",
-      "mileage": 3.1
+      "mileage": 3.1,
+      "cc": 1400
     },
     {
       "id": 25,
@@ -352,7 +376,8 @@
       "rub": 2153138,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCkNdIcBsw",
       "trim": "2023 Lamando L 280TSI DSG Sport",
-      "mileage": 4.6
+      "mileage": 4.6,
+      "cc": 1400
     },
     {
       "id": 26,
@@ -366,7 +391,8 @@
       "rub": 1896701,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCo8Q8rY9M",
       "trim": "2023 Lamando L 280TSI DSG Comfort",
-      "mileage": 3
+      "mileage": 3,
+      "cc": 1400
     },
     {
       "id": 27,
@@ -380,7 +406,8 @@
       "rub": 1665445,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCuyIAKdlw",
       "trim": "2021 Corolla 1.2T S-CVT Elite PLUS",
-      "mileage": 4.4
+      "mileage": 4.4,
+      "cc": 1200
     },
     {
       "id": 28,
@@ -394,7 +421,8 @@
       "rub": 1512172,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCvYE4OKJU",
       "trim": "2022 1.5L CVT Luxury PLUS",
-      "mileage": 40000
+      "mileage": 40000,
+      "cc": 1500
     },
     {
       "id": 29,
@@ -408,7 +436,8 @@
       "rub": 1563459,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFT-HufCsM",
       "trim": "2022 1.5 CVT",
-      "mileage": 29000
+      "mileage": 29000,
+      "cc": 1500
     },
     {
       "id": 30,
@@ -436,7 +465,8 @@
       "rub": 2219581,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCyxRnXOlI",
       "trim": "2023 Facelift 1.5L CVT Sport",
-      "mileage": 2.8
+      "mileage": 2.8,
+      "cc": 1500
     },
     {
       "id": 32,
@@ -450,7 +480,8 @@
       "rub": 2232403,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy358DWaM",
       "trim": "2023 1.5L CVT Heat Wave",
-      "mileage": 2.8
+      "mileage": 2.8,
+      "cc": 1500
     },
     {
       "id": 33,
@@ -464,7 +495,8 @@
       "rub": 2078540,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy7uGETw0",
       "trim": "2023 1.5L CVT Turbo",
-      "mileage": 3.2
+      "mileage": 3.2,
+      "cc": 1500
     },
     {
       "id": 34,
@@ -478,7 +510,8 @@
       "rub": 2270868,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy_H__a9Q",
       "trim": "2023 1.5L CVT Tech",
-      "mileage": 3.1
+      "mileage": 3.1,
+      "cc": 1500
     },
     {
       "id": 35,
@@ -492,7 +525,8 @@
       "rub": 1866979,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIeOvABUZ4",
       "trim": "2023 1.5 CVT Elegance",
-      "mileage": 41000
+      "mileage": 41000,
+      "cc": 1500
     },
     {
       "id": 36,
@@ -506,7 +540,8 @@
       "rub": 1905445,
       "link": null,
       "trim": "2023 Vezel 1.5L CVT Pioneer",
-      "mileage": 61000
+      "mileage": 61000,
+      "cc": 1500
     },
     {
       "id": 37,
@@ -520,7 +555,8 @@
       "rub": 1627569,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCzCy-QD00",
       "trim": "2022 CVT Premium",
-      "mileage": 44000
+      "mileage": 44000,
+      "cc": 1500
     },
     {
       "id": 38,
@@ -534,7 +570,8 @@
       "rub": 1815692,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcnLdAdzk",
       "trim": "2023 1.5L комфорт",
-      "mileage": 14000
+      "mileage": 14000,
+      "cc": 1500
     },
     {
       "id": 39,
@@ -548,7 +585,8 @@
       "rub": 1777226,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFT2R6TUN4",
       "trim": "2023 1.5L комфорт",
-      "mileage": 27000
+      "mileage": 27000,
+      "cc": 1500
     },
     {
       "id": 40,
@@ -562,7 +600,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTdBopVYc",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 600
+      "mileage": 600,
+      "cc": 1500
     },
     {
       "id": 41,
@@ -576,7 +615,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTlR7qVfg",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 900
+      "mileage": 900,
+      "cc": 1500
     },
     {
       "id": 42,
@@ -590,7 +630,8 @@
       "rub": 2264457,
       "link": null,
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 1000
+      "mileage": 1000,
+      "cc": 1500
     },
     {
       "id": 43,
@@ -604,7 +645,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiTYerE0A",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 600
+      "mileage": 600,
+      "cc": 1500
     },
     {
       "id": 44,
@@ -618,7 +660,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiQeHkBMw",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 500
+      "mileage": 500,
+      "cc": 1500
     },
     {
       "id": 45,
@@ -632,7 +675,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiC2w2ejI",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 200
+      "mileage": 200,
+      "cc": 1500
     },
     {
       "id": 46,
@@ -646,7 +690,8 @@
       "rub": 2264457,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIhyXgZPbs",
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 800
+      "mileage": 800,
+      "cc": 1500
     },
     {
       "id": 47,
@@ -660,7 +705,8 @@
       "rub": 1730144,
       "link": null,
       "trim": "2021 PRO 270T DSG Премиум",
-      "mileage": 69000
+      "mileage": 69000,
+      "cc": 1500
     },
     {
       "id": 48,
@@ -674,7 +720,8 @@
       "rub": 1644468,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDDuE5uWkQ",
       "trim": "2021 Vision X6 PRO 1.4T Automatic Premium",
-      "mileage": 4.1
+      "mileage": 4.1,
+      "cc": 1400
     },
     {
       "id": 49,
@@ -688,7 +735,8 @@
       "rub": 1526839,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDDwK-sEsA",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
-      "mileage": 2.4
+      "mileage": 2.4,
+      "cc": 1500
     },
     {
       "id": 50,
@@ -702,7 +750,8 @@
       "rub": 1552483,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDD5UDrGhY",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
-      "mileage": 1.3
+      "mileage": 1.3,
+      "cc": 1500
     },
     {
       "id": 51,
@@ -716,7 +765,8 @@
       "rub": 1552483,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDD60j6Cqs",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
-      "mileage": 2.2
+      "mileage": 2.2,
+      "cc": 1500
     },
     {
       "id": 52,
@@ -730,7 +780,8 @@
       "rub": 2012097,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEAMmbEmc",
       "trim": "2023 280TSI Automatic Premium",
-      "mileage": 1.8
+      "mileage": 1.8,
+      "cc": 1400
     },
     {
       "id": 53,
@@ -744,7 +795,8 @@
       "rub": 1935166,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDECc7rcHY",
       "trim": "2022 Panda Edition 1.4T Automatic Enjoy PRO",
-      "mileage": 3.4
+      "mileage": 3.4,
+      "cc": 1400
     },
     {
       "id": 54,
@@ -758,7 +810,8 @@
       "rub": 1518583,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEI3bOGlM",
       "trim": "2021 PLUS 1.5T DCT Luxury Connected",
-      "mileage": 4.6
+      "mileage": 4.6,
+      "cc": 1500
     },
     {
       "id": 55,
@@ -772,7 +825,8 @@
       "rub": 1557048,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEI3bOGlM",
       "trim": "2023 National Trend 1.5T Automatic Urban",
-      "mileage": 3.5
+      "mileage": 3.5,
+      "cc": 1500
     },
     {
       "id": 56,
@@ -786,7 +840,8 @@
       "rub": 1582692,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEYG4KJ3Q",
       "trim": "2022 Wind Rider 1.5T CVT Good Fortune",
-      "mileage": 4.9
+      "mileage": 4.9,
+      "cc": 1500
     },
     {
       "id": 57,
@@ -800,7 +855,8 @@
       "rub": 1627569,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEe2dXQZI",
       "trim": "X70 PLUS 2021 Модифицированный 1.5T DCT Mountain PRO 5 мест",
-      "mileage": 3.4
+      "mileage": 3.4,
+      "cc": 1500
     },
     {
       "id": 58,
@@ -814,7 +870,8 @@
       "rub": 1899034,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEO3EcSgA",
       "trim": "2023 1.5T DCT Beyond PRO 7-seat",
-      "mileage": 0.4
+      "mileage": 0.4,
+      "cc": 1500
     },
     {
       "id": 59,
@@ -828,7 +885,8 @@
       "rub": 2274915,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDsivp7Hk8",
       "trim": "2022 2.0L CVT XV",
-      "mileage": 16000
+      "mileage": 16000,
+      "cc": 2000
     },
     {
       "id": 60,
@@ -842,7 +900,8 @@
       "rub": 2316328,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDERUEpFho",
       "trim": "2021 2.0L Automatic 2WD Skyactiv Explore",
-      "mileage": 36000
+      "mileage": 36000,
+      "cc": 2000
     },
     {
       "id": 61,
@@ -856,7 +915,8 @@
       "rub": 1945751,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIdLqzHF-g",
       "trim": "2022 2.0л CVT XV Premium Luxary",
-      "mileage": 41000
+      "mileage": 41000,
+      "cc": 2000
     },
     {
       "id": 62,
@@ -870,7 +930,8 @@
       "rub": 1932929,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIdKoPOZaI",
       "trim": "2022 2.0 л CVT Premium Luxary",
-      "mileage": 47000
+      "mileage": 47000,
+      "cc": 2000
     },
     {
       "id": 63,
@@ -884,7 +945,8 @@
       "rub": 1589103,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIhr3upKV8",
       "trim": "2023 1.5 CVT GLX Elite",
-      "mileage": 26000
+      "mileage": 26000,
+      "cc": 1500
     },
     {
       "id": 64,
@@ -898,7 +960,8 @@
       "rub": 2531383,
       "link": null,
       "trim": "2023 A3L Limousine 35 TFSI Fashion Sport",
-      "mileage": 3000
+      "mileage": 3000,
+      "cc": 1400
     },
     {
       "id": 65,
@@ -912,7 +975,8 @@
       "rub": null,
       "link": null,
       "trim": "22г 40 TFSI комфорт",
-      "mileage": 33000
+      "mileage": 33000,
+      "cc": 2000
     },
     {
       "id": 66,
@@ -926,7 +990,8 @@
       "rub": 2251635,
       "link": null,
       "trim": "22г sDrive20Li стиль",
-      "mileage": 65000
+      "mileage": 65000,
+      "cc": 1500
     },
     {
       "id": 67,
@@ -940,7 +1005,8 @@
       "rub": 2379854,
       "link": null,
       "trim": "22г sDrive20Li стиль",
-      "mileage": 56000
+      "mileage": 56000,
+      "cc": 1500
     },
     {
       "id": 68,
@@ -954,7 +1020,8 @@
       "rub": 2083748,
       "link": null,
       "trim": "17 год, рестайлинг, C 180 L, спортивная комплектация",
-      "mileage": 44000
+      "mileage": 44000,
+      "cc": 1600
     },
     {
       "id": 69,
@@ -968,7 +1035,8 @@
       "rub": 3044258,
       "link": null,
       "trim": "23Г 280TSI, передний привод, комплектация Luxury Plus",
-      "mileage": 14000
+      "mileage": 14000,
+      "cc": 1400
     },
     {
       "id": 70,
@@ -982,7 +1050,8 @@
       "rub": 2492917,
       "link": null,
       "trim": "22 г., 280TSI, передний привод, комплектация Luxury Smart",
-      "mileage": 47000
+      "mileage": 47000,
+      "cc": 1400
     },
     {
       "id": 71,
@@ -996,7 +1065,8 @@
       "rub": 2916039,
       "link": null,
       "trim": "23 г., 280TSI, передний привод, комплектация Luxury Plus Advanced",
-      "mileage": 43000
+      "mileage": 43000,
+      "cc": 1400
     },
     {
       "id": 72,
@@ -1010,7 +1080,8 @@
       "rub": 1984084,
       "link": null,
       "trim": "24г 200TSI DSG Pro",
-      "mileage": 150
+      "mileage": 150,
+      "cc": 1200
     },
     {
       "id": 73,
@@ -1024,7 +1095,8 @@
       "rub": 2108261,
       "link": null,
       "trim": "23г 280TSI DSG люкс",
-      "mileage": 12000
+      "mileage": 12000,
+      "cc": 1400
     },
     {
       "id": 74,
@@ -1038,7 +1110,8 @@
       "rub": 1460885,
       "link": null,
       "trim": "22г 1.5L CVT PLUS",
-      "mileage": 50000
+      "mileage": 50000,
+      "cc": 1500
     },
     {
       "id": 75,
@@ -1052,7 +1125,8 @@
       "rub": null,
       "link": null,
       "trim": "2023г рестайлиг 2.0L CVT премиум",
-      "mileage": 23000
+      "mileage": 23000,
+      "cc": 2000
     },
     {
       "id": 76,
@@ -1066,7 +1140,8 @@
       "rub": null,
       "link": null,
       "trim": "23 г., 240TURBO, полный привод, комплектация Premium, 5 мест",
-      "mileage": 9000
+      "mileage": 9000,
+      "cc": 1500
     },
     {
       "id": 77,
@@ -1080,7 +1155,8 @@
       "rub": 1997039,
       "link": null,
       "trim": "23г 2,0 л, вариатор CVT, XV Prem Luxury",
-      "mileage": 30000
+      "mileage": 30000,
+      "cc": 2000
     },
     {
       "id": 78,
@@ -1094,7 +1170,8 @@
       "rub": 2009861,
       "link": null,
       "trim": "22 год, 2.0 л, вариатор CVT, комплектация XV",
-      "mileage": 13000
+      "mileage": 13000,
+      "cc": 2000
     },
     {
       "id": 79,
@@ -1108,7 +1185,8 @@
       "rub": 1512172,
       "link": null,
       "trim": "22г PLUS 1.5T DSG люкс",
-      "mileage": 25000
+      "mileage": 25000,
+      "cc": 1500
     },
     {
       "id": 80,
@@ -1122,7 +1200,8 @@
       "rub": 1512172,
       "link": null,
       "trim": "23г рестайлинг 1.5T автомат городская версия",
-      "mileage": 29000
+      "mileage": 29000,
+      "cc": 1500
     },
     {
       "id": 81,
@@ -1136,7 +1215,8 @@
       "rub": 1435241,
       "link": null,
       "trim": "2023 1.5L DCT Enjoy",
-      "mileage": 44000
+      "mileage": 44000,
+      "cc": 1500
     },
     {
       "id": 82,
@@ -1150,7 +1230,8 @@
       "rub": 1466706,
       "link": null,
       "trim": "22Г 230THP THE ONE",
-      "mileage": 42000
+      "mileage": 42000,
+      "cc": 1200
     }
   ]
 }
