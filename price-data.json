@@ -1,7 +1,7 @@
 {
   "inventoryDate": "2026-12-17",
-  "priceDate": "2026-12-25",
-  "rate": 12.2587,
+  "priceDate": "2026-12-26",
+  "rate": 12.2364,
   "verified": false,
   "cars": [
     {
@@ -13,15 +13,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 115800,
-      "rub": 2143956,
+      "rub": 2140968,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVKboVWA0",
       "trim": "2022 A3L Limousine 35 TFSI Progressive Elegant",
       "mileage": 30000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2145421,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2143956,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 2,
@@ -32,15 +32,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 134300,
-      "rub": 2378516,
+      "rub": 2375101,
       "link": "https://max.ru/channel_AvtoTopFM1/AaF3xMeBY_w",
       "trim": "2022 A3L Limousine 35 TFSI Progressive Elegant",
       "mileage": 48000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2380054,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2378516,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 3,
@@ -51,15 +51,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 115800,
-      "rub": 2143956,
+      "rub": 2140968,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVZ4ReJns",
       "trim": "2022 35 TFSI Progressive Dynamic",
       "mileage": 39000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2145421,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2143956,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 4,
@@ -70,15 +70,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 164800,
-      "rub": 2765223,
+      "rub": 2761105,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCVdIE-VJ8",
       "trim": "2022 35 TFSI Sport Dynamic",
       "mileage": 42000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2766882,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2765223,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 5,
@@ -89,15 +89,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 160300,
-      "rub": 2708168,
+      "rub": 2704153,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFUG1uIK2Y",
       "trim": "2022 35TFSI Спорт",
       "mileage": 39000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2709809,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2708168,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 6,
@@ -108,15 +108,15 @@
       "hp": 140,
       "engine": "1.5T",
       "cny": 131300,
-      "rub": 2355373,
+      "rub": 2352025,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcQe9CNEc",
       "trim": "2022 sDrive20Li Sport",
       "mileage": 58000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2356968,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2355373,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 7,
@@ -127,15 +127,15 @@
       "hp": 140,
       "engine": "1.5T",
       "cny": 128300,
-      "rub": 2317336,
+      "rub": 2314057,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCfKK4mE3w",
       "trim": "2022 sDrive20Li Luxury",
       "mileage": 43000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2318919,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2317336,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 8,
@@ -146,15 +146,15 @@
       "hp": 140,
       "engine": "1.5T",
       "cny": 121300,
-      "rub": 2228583,
+      "rub": 2225466,
       "link": null,
       "trim": "2022г. sDrive20Li премиум",
       "mileage": 55000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2230139,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2228583,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 9,
@@ -165,15 +165,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 143300,
-      "rub": 2492626,
+      "rub": 2489004,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcV-q4Uhk",
       "trim": "2022 280TSI Luxary",
       "mileage": 45000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2494200,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2492626,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 10,
@@ -184,15 +184,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 174300,
-      "rub": 2885673,
+      "rub": 2881336,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcbCLWKS0",
       "trim": "2023 280TSI Luxary Plus Advanced",
       "mileage": 5000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2887369,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2885673,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 11,
@@ -203,15 +203,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 120800,
-      "rub": 2207350,
+      "rub": 2204247,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgMeQMdS4",
       "trim": "2021 280TSI DSG R-Line",
       "mileage": 40000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2208836,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2207350,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 12,
@@ -222,15 +222,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 123800,
-      "rub": 2245387,
+      "rub": 2242214,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgZczOC8c",
       "trim": "2021 280TSI DSG R-Line",
       "mileage": 37000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2246884,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2245387,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 13,
@@ -241,15 +241,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 94800,
-      "rub": 1877698,
+      "rub": 1875194,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgc2PkY9g",
       "trim": "2021 280TSI DSG 30th Anniversary",
       "mileage": 8800,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1879081,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1877698,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 14,
@@ -260,15 +260,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 103800,
-      "rub": 1991809,
+      "rub": 1989097,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDsXARjQjA",
       "trim": "2021 280TSI DSG PRO",
       "mileage": 48000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1993227,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1991809,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 15,
@@ -279,15 +279,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 118300,
-      "rub": 2175653,
+      "rub": 2172607,
       "link": "https://max.ru/channel_AvtoTopFM1/AaF32RNuVos",
       "trim": "2021 280TSI DSG R-Line",
       "mileage": 35000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2177129,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2175653,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 16,
@@ -298,15 +298,15 @@
       "hp": 116,
       "engine": "1.2T",
       "cny": 84800,
-      "rub": 2104514,
+      "rub": 2101228,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgkiX-TJk",
       "trim": "2025 200TSI DSG Comfortline",
       "mileage": 0.029,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 2105074,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2104514,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 17,
@@ -317,15 +317,15 @@
       "hp": 116,
       "engine": "1.2T",
       "cny": 71800,
-      "rub": 1547679,
+      "rub": 1545710,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCgmtejXP8",
       "trim": "2023 200TSI DSG Highline PRO",
       "mileage": 4.7,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 1548834,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1547679,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 18,
@@ -336,15 +336,15 @@
       "hp": 116,
       "engine": "1.2T",
       "cny": 75800,
-      "rub": 1598395,
+      "rub": 1596333,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjYLOFV9k",
       "trim": "2023 200TSI DSG Highline PRO",
       "mileage": 4.4,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 1599566,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1598395,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 19,
@@ -355,15 +355,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 121800,
-      "rub": 2799966,
+      "rub": 2795431,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjaYsRHJo",
       "trim": "2023 280TSI DSG Comfortline (2M Edition)",
       "mileage": 4.9,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2800739,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2799966,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 20,
@@ -374,15 +374,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 151800,
-      "rub": 2600397,
+      "rub": 2596579,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjcissG4c",
       "trim": "2025 Public Edition 280TSI DSG Highline",
       "mileage": 0.047,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2602004,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2600397,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 21,
@@ -393,15 +393,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 89300,
-      "rub": 1807964,
+      "rub": 1805587,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTrAPlB9M",
       "trim": "2022 Lamando L 280TSI DSG Sport",
       "mileage": 39000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1809326,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1807964,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 22,
@@ -412,15 +412,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 107800,
-      "rub": 2042524,
+      "rub": 2039721,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjkIZqf2I",
       "trim": "2022 Lamando L 280TSI DSG Sport",
       "mileage": 5.2,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2043959,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2042524,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 23,
@@ -431,15 +431,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 93800,
-      "rub": 1865019,
+      "rub": 1862539,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCjmTPmHM4",
       "trim": "2022 Lamando L 280TSI DSG Comfort",
       "mileage": 5.4,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1866399,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1865019,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 24,
@@ -450,15 +450,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 103300,
-      "rub": 1985469,
+      "rub": 1982769,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCo4stOMhM",
       "trim": "2023 Lamando L 280TSI DSG Sport",
       "mileage": 3.1,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1986886,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1985469,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 25,
@@ -469,15 +469,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 114800,
-      "rub": 2131277,
+      "rub": 2128312,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCkNdIcBsw",
       "trim": "2023 Lamando L 280TSI DSG Sport",
       "mileage": 4.6,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2132739,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2131277,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 26,
@@ -488,15 +488,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 94800,
-      "rub": 1877698,
+      "rub": 1875194,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCo8Q8rY9M",
       "trim": "2023 Lamando L 280TSI DSG Comfort",
       "mileage": 3,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1879081,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1877698,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 27,
@@ -507,15 +507,15 @@
       "hp": 116,
       "engine": "1.2T",
       "cny": 79800,
-      "rub": 1649110,
+      "rub": 1646957,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCuyIAKdlw",
       "trim": "2021 Corolla 1.2T S-CVT Elite PLUS",
       "mileage": 4.4,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 1650297,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1649110,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 28,
@@ -526,15 +526,15 @@
       "hp": 112,
       "engine": "1.5L",
       "cny": 64300,
-      "rub": 1497267,
+      "rub": 1495465,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCvYE4OKJU",
       "trim": "2022 1.5L CVT Luxury PLUS",
       "mileage": 40000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1498599,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1497267,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 29,
@@ -545,15 +545,15 @@
       "hp": 112,
       "engine": "1.5L",
       "cny": 68300,
-      "rub": 1547983,
+      "rub": 1546088,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFT-HufCsM",
       "trim": "2022 1.5 CVT",
       "mileage": 29000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1549331,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1547983,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 30,
@@ -579,15 +579,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 118800,
-      "rub": 2196886,
+      "rub": 2193826,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCyxRnXOlI",
       "trim": "2023 Facelift 1.5L CVT Sport",
       "mileage": 2.8,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2198432,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2196886,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 32,
@@ -598,15 +598,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 119800,
-      "rub": 2209565,
+      "rub": 2206482,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy358DWaM",
       "trim": "2023 1.5L CVT Heat Wave",
       "mileage": 2.8,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2211115,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2209565,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 33,
@@ -617,15 +617,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 107800,
-      "rub": 2057418,
+      "rub": 2054612,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy7uGETw0",
       "trim": "2023 1.5L CVT Turbo",
       "mileage": 3.2,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2058921,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2057418,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 34,
@@ -636,15 +636,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 122800,
-      "rub": 2247602,
+      "rub": 2244450,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCy_H__a9Q",
       "trim": "2023 1.5L CVT Tech",
       "mileage": 3.1,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2249164,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2247602,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 35,
@@ -655,15 +655,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 91300,
-      "rub": 1848215,
+      "rub": 1845790,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIeOvABUZ4",
       "trim": "2023 1.5 CVT Elegance",
       "mileage": 41000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1849654,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1848215,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 36,
@@ -674,15 +674,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 94300,
-      "rub": 1886252,
+      "rub": 1883758,
       "link": null,
       "trim": "2023 Vezel 1.5L CVT Pioneer",
       "mileage": 61000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1887702,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1886252,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 37,
@@ -693,15 +693,15 @@
       "hp": 124,
       "engine": "1.5L",
       "cny": 73300,
-      "rub": 1611378,
+      "rub": 1609368,
       "link": "https://max.ru/channel_AvtoTopFM1/AaCzCy-QD00",
       "trim": "2022 CVT Premium",
       "mileage": 44000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1612745,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1611378,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 38,
@@ -712,15 +712,15 @@
       "hp": 150,
       "engine": "1.5L",
       "cny": 87300,
-      "rub": 1797500,
+      "rub": 1795167,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIcnLdAdzk",
       "trim": "2023 1.5L комфорт",
       "mileage": 14000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1798922,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1797500,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 39,
@@ -731,15 +731,15 @@
       "hp": 150,
       "engine": "1.5L",
       "cny": 84300,
-      "rub": 1750846,
+      "rub": 1748582,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFT2R6TUN4",
       "trim": "2023 1.5L комфорт",
       "mileage": 27000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1752257,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1750846,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 40,
@@ -750,15 +750,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTdBopVYc",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 600,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 41,
@@ -769,15 +769,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaFTlR7qVfg",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 900,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 42,
@@ -788,15 +788,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": null,
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 1000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 43,
@@ -807,15 +807,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiTYerE0A",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 600,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 44,
@@ -826,15 +826,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiQeHkBMw",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 500,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 45,
@@ -845,15 +845,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIiC2w2ejI",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 200,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 46,
@@ -864,15 +864,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 122300,
-      "rub": 2241262,
+      "rub": 2238122,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIhyXgZPbs",
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 800,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2242822,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2241262,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 47,
@@ -883,15 +883,15 @@
       "hp": 159,
       "engine": "1.5T",
       "cny": 81300,
-      "rub": 1712809,
+      "rub": 1710615,
       "link": null,
       "trim": "2021 PRO 270T DSG Премиум",
       "mileage": 69000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1714208,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1712809,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 48,
@@ -902,15 +902,15 @@
       "hp": 141,
       "engine": "1.4T",
       "cny": 75800,
-      "rub": 1628182,
+      "rub": 1626116,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDDuE5uWkQ",
       "trim": "2021 Vision X6 PRO 1.4T Automatic Premium",
       "mileage": 4.1,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1629490,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1628182,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 49,
@@ -921,15 +921,15 @@
       "hp": 114,
       "engine": "1.5L",
       "cny": 49800,
-      "rub": 1510542,
+      "rub": 1509047,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDDwK-sEsA",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
       "mileage": 2.4,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1512726,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1510542,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 50,
@@ -940,15 +940,15 @@
       "hp": 114,
       "engine": "1.5L",
       "cny": 51800,
-      "rub": 1535900,
+      "rub": 1534358,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDD5UDrGhY",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
       "mileage": 1.3,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1538092,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1535900,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 51,
@@ -959,15 +959,15 @@
       "hp": 114,
       "engine": "1.5L",
       "cny": 51800,
-      "rub": 1535900,
+      "rub": 1534358,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDD60j6Cqs",
       "trim": "2021 Vision X3 PRO 1.5L CVT Premium",
       "mileage": 2.2,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1538092,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1535900,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 52,
@@ -978,15 +978,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 103800,
-      "rub": 1991809,
+      "rub": 1989097,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEAMmbEmc",
       "trim": "2023 280TSI Automatic Premium",
       "mileage": 1.8,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1993227,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1991809,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 53,
@@ -997,15 +997,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 97800,
-      "rub": 1915735,
+      "rub": 1913162,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDECc7rcHY",
       "trim": "2022 Panda Edition 1.4T Automatic Enjoy PRO",
       "mileage": 3.4,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 1917130,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1915735,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 54,
@@ -1016,15 +1016,15 @@
       "hp": 150,
       "engine": "1.5T",
       "cny": 64800,
-      "rub": 1503607,
+      "rub": 1501793,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEI3bOGlM",
       "trim": "2021 PLUS 1.5T DCT Luxury Connected",
       "mileage": 4.6,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1504941,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1503607,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 55,
@@ -1035,15 +1035,15 @@
       "hp": 150,
       "engine": "1.5T",
       "cny": 67800,
-      "rub": 1541644,
+      "rub": 1539760,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEI3bOGlM",
       "trim": "2023 National Trend 1.5T Automatic Urban",
       "mileage": 3.5,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1542989,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1541644,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 56,
@@ -1054,15 +1054,15 @@
       "hp": 156,
       "engine": "1.5T",
       "cny": 69800,
-      "rub": 1567001,
+      "rub": 1565072,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEYG4KJ3Q",
       "trim": "2022 Wind Rider 1.5T CVT Good Fortune",
       "mileage": 4.9,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1568355,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1567001,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 57,
@@ -1073,15 +1073,15 @@
       "hp": 156,
       "engine": "1.5T",
       "cny": 73300,
-      "rub": 1611378,
+      "rub": 1609368,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEe2dXQZI",
       "trim": "X70 PLUS 2021 Модифицированный 1.5T DCT Mountain PRO 5 мест",
       "mileage": 3.4,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1612745,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1611378,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 58,
@@ -1092,15 +1092,15 @@
       "hp": 156,
       "engine": "1.5T",
       "cny": 93800,
-      "rub": 1879913,
+      "rub": 1877430,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDEO3EcSgA",
       "trim": "2023 1.5T DCT Beyond PRO 7-seat",
       "mileage": 0.4,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1881361,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1879913,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 59,
@@ -1111,15 +1111,15 @@
       "hp": 151,
       "engine": "2.0L",
       "cny": 103300,
-      "rub": 2250047,
+      "rub": 2247310,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDsivp7Hk8",
       "trim": "2022 2.0L CVT XV",
       "mileage": 16000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 2252684,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2250047,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 60,
@@ -1130,15 +1130,15 @@
       "hp": 158,
       "engine": "2.0L",
       "cny": 78000,
-      "rub": 2288609,
+      "rub": 2286404,
       "link": "https://max.ru/channel_AvtoTopFM1/AaDERUEpFho",
       "trim": "2021 2.0L Automatic 2WD Skyactiv Explore",
       "mileage": 36000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 2292843,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2288609,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 61,
@@ -1149,15 +1149,15 @@
       "hp": 151,
       "engine": "2.0L",
       "cny": 78300,
-      "rub": 1924457,
+      "rub": 1922296,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIdLqzHF-g",
       "trim": "2022 2.0л CVT XV Premium Luxary",
       "mileage": 41000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 1926995,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1924457,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 62,
@@ -1168,15 +1168,15 @@
       "hp": 151,
       "engine": "2.0L",
       "cny": 77300,
-      "rub": 1911778,
+      "rub": 1909641,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIdKoPOZaI",
       "trim": "2022 2.0 л CVT Premium Luxary",
       "mileage": 47000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 1914312,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1911778,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 63,
@@ -1187,15 +1187,15 @@
       "hp": 115,
       "engine": "1.5L",
       "cny": 70300,
-      "rub": 1573341,
+      "rub": 1571400,
       "link": "https://max.ru/channel_AvtoTopFM1/AaIhr3upKV8",
       "trim": "2023 1.5 CVT GLX Elite",
       "mileage": 26000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1574697,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1573341,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 64,
@@ -1206,15 +1206,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 144300,
-      "rub": 2505305,
+      "rub": 2501660,
       "link": null,
       "trim": "2023 A3L Limousine 35 TFSI Fashion Sport",
       "mileage": 3000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2506883,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2505305,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 65,
@@ -1241,15 +1241,15 @@
       "hp": 140,
       "engine": "1.5T",
       "cny": 121300,
-      "rub": 2228583,
+      "rub": 2225466,
       "link": null,
       "trim": "22г sDrive20Li стиль",
       "mileage": 65000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2230139,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2228583,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 67,
@@ -1260,15 +1260,15 @@
       "hp": 140,
       "engine": "1.5T",
       "cny": 131300,
-      "rub": 2355373,
+      "rub": 2352025,
       "link": null,
       "trim": "22г sDrive20Li стиль",
       "mileage": 56000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 2356968,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2355373,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 68,
@@ -1279,15 +1279,15 @@
       "hp": 156,
       "engine": "1.6T",
       "cny": 87000,
-      "rub": 2060902,
+      "rub": 2058539,
       "link": null,
       "trim": "17 год, рестайлинг, C 180 L, спортивная комплектация",
       "mileage": 44000,
       "cc": 1600,
       "fuel": "petrol",
-      "previousRub": 2063555,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2060902,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 69,
@@ -1298,15 +1298,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 184300,
-      "rub": 3012462,
+      "rub": 3007894,
       "link": null,
       "trim": "23Г 280TSI, передний привод, комплектация Luxury Plus",
       "mileage": 14000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 3014197,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 3012462,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 70,
@@ -1317,15 +1317,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 141300,
-      "rub": 2467268,
+      "rub": 2463692,
       "link": null,
       "trim": "22 г., 280TSI, передний привод, комплектация Luxury Smart",
       "mileage": 47000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2468834,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2467268,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 71,
@@ -1336,15 +1336,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 174300,
-      "rub": 2885673,
+      "rub": 2881336,
       "link": null,
       "trim": "23 г., 280TSI, передний привод, комплектация Luxury Plus Advanced",
       "mileage": 43000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2887369,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2885673,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 72,
@@ -1355,15 +1355,15 @@
       "hp": 116,
       "engine": "1.2T",
       "cny": 77300,
-      "rub": 1965291,
+      "rub": 1962258,
       "link": null,
       "trim": "24г 200TSI DSG Pro",
       "mileage": 150,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 1965807,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1965291,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 73,
@@ -1374,15 +1374,15 @@
       "hp": 150,
       "engine": "1.4T",
       "cny": 111300,
-      "rub": 2086901,
+      "rub": 2084016,
       "link": null,
       "trim": "23г 280TSI DSG люкс",
       "mileage": 12000,
       "cc": 1400,
       "fuel": "petrol",
-      "previousRub": 2088349,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 2086901,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 74,
@@ -1393,15 +1393,15 @@
       "hp": 112,
       "engine": "1.5L",
       "cny": 60300,
-      "rub": 1446552,
+      "rub": 1444841,
       "link": null,
       "trim": "22г 1.5L CVT PLUS",
       "mileage": 50000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1447868,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1446552,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 75,
@@ -1444,15 +1444,15 @@
       "hp": 151,
       "engine": "2.0L",
       "cny": 82300,
-      "rub": 1975172,
+      "rub": 1972920,
       "link": null,
       "trim": "23г 2,0 л, вариатор CVT, XV Prem Luxury",
       "mileage": 30000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 1977726,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1975172,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 78,
@@ -1463,15 +1463,15 @@
       "hp": 151,
       "engine": "2.0L",
       "cny": 83300,
-      "rub": 1987851,
+      "rub": 1985576,
       "link": null,
       "trim": "22 год, 2.0 л, вариатор CVT, комплектация XV",
       "mileage": 13000,
       "cc": 2000,
       "fuel": "petrol",
-      "previousRub": 1990409,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1987851,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 79,
@@ -1482,15 +1482,15 @@
       "hp": 150,
       "engine": "1.5T",
       "cny": 64300,
-      "rub": 1497267,
+      "rub": 1495465,
       "link": null,
       "trim": "22г PLUS 1.5T DSG люкс",
       "mileage": 25000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1498599,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1497267,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 80,
@@ -1501,15 +1501,15 @@
       "hp": 150,
       "engine": "1.5T",
       "cny": 64300,
-      "rub": 1497267,
+      "rub": 1495465,
       "link": null,
       "trim": "23г рестайлинг 1.5T автомат городская версия",
       "mileage": 29000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1498599,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1497267,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 81,
@@ -1520,15 +1520,15 @@
       "hp": 113,
       "engine": "1.5L",
       "cny": 58300,
-      "rub": 1421194,
+      "rub": 1419530,
       "link": null,
       "trim": "2023 1.5L DCT Enjoy",
       "mileage": 44000,
       "cc": 1500,
       "fuel": "petrol",
-      "previousRub": 1422502,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1421194,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     },
     {
       "id": 82,
@@ -1539,20 +1539,20 @@
       "hp": 136,
       "engine": "1.2T",
       "cny": 64300,
-      "rub": 1452587,
+      "rub": 1450791,
       "link": null,
       "trim": "22Г 230THP THE ONE",
       "mileage": 42000,
       "cc": 1200,
       "fuel": "petrol",
-      "previousRub": 1453713,
-      "priceDate": "2026-12-25",
-      "rateDate": "25.12.2026"
+      "previousRub": 1452587,
+      "priceDate": "2026-12-26",
+      "rateDate": "26.12.2026"
     }
   ],
-  "rateDate": "25.12.2026",
+  "rateDate": "26.12.2026",
   "updatedCount": 78,
   "calculationMethod": "worker_api_partial",
   "apiVerified": true,
-  "eurRate": 87.6085
+  "eurRate": 87.5963
 }
